@@ -32,3 +32,6 @@ BPS SHA-256: 67d78806f30d10734a01acd266df31fee1af5399f5f2db451005f853e02f5537
 
 Mesen 2.2.1: the recorded campaign completed; 10 of 10 selected checkpoints matched FCEUX for sampled game state and nametable bytes. This is not continuous full-screen or hardware verification.
 
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
