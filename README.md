@@ -6,6 +6,12 @@ Patch-only release for the original Japanese Famicom/NES game. Download the ZIP 
 
 The other edition is available at [Ninja Cop Saizou: Redone](https://github.com/RetchERez/Ninja-Cop-Saizou-Redone).
 
+<p align="center">
+<img src="images/screenshot-1.png" alt="Ninja Cop Saizou: English Translation, picture 1" width="32%">
+<img src="images/screenshot-2.png" alt="Ninja Cop Saizou: English Translation, picture 2" width="32%">
+<img src="images/screenshot-3.png" alt="Ninja Cop Saizou: English Translation, picture 3" width="32%">
+</p>
+
 ## Patch readme
 
 Ninja Cop Saizou - English Translation v1.0
